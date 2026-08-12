@@ -6,3 +6,6 @@
 Module.symvers
 compile_commands.json
 modules.order
+*.pkg.tar
+src
+pkg
