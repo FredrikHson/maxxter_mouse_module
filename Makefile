@@ -13,7 +13,7 @@ clean:
 	make -C /lib/modules/$(TARGET)/build M=$(CURDIR) clean
 
 load: all
-	sudo insmod maxxter_gaming_mouse.ko
+	sudo insmod maxxter-gaming-mouse.ko
 
 unload:
-	sudo rmmod maxxter_gaming_mouse
+	sudo rmmod maxxter-gaming-mouse
