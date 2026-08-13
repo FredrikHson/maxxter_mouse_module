@@ -11,7 +11,7 @@ conflicts=("${_pkgbase}")
 source=('Makefile'
     'maxxter-gaming-mouse.c'
     'dkms.conf')
-sha256sums=('834c66a147346f55d8bb413fb9ac38973565df9b5db4c39bdfcfcf88d923a6b8'
+sha256sums=('3aa5f9b87e75ae99fdc5fa58339f1f7a57cdf426e6e9158f9ee43c849e37d29b'
             '39b9353d042f94ddd0e82c959d2e71cc6e1c192e71220198ca69cb39af4c3b48'
             '82677c12245a46527b6305d413cbbab3636c8c35f525f49c15e791fec7fa74c7')
 

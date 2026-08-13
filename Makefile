@@ -3,9 +3,6 @@ obj-m += maxxter-gaming-mouse.o
 
 TARGET := $(shell uname -r)
 
-bear: # compile_commands.json for clangd
-	bear -- make all
-
 all:
 	make -C /lib/modules/$(TARGET)/build M=$(CURDIR) modules
 
@@ -17,3 +14,7 @@ load: all
 
 unload:
 	sudo rmmod maxxter-gaming-mouse
+
+bear: # compile_commands.json for clangd
+	bear -- make all
+
